@@ -1,0 +1,17 @@
+Total Unique Links Extracted: 30
+Title : facts
+total_urls_robots: 0
+total_urls_sitemap: 21
+total_urls_css: 1
+total_urls_js: 1
+total_urls_in_js: 0
+total_urls_in_sitemaps: 0
+total_urls_internal: 4
+total_urls_external: 0
+total_urls_images: 4
+total_urls: 30
+200, http://facts.htb:80/400
+200, http://facts.htb:80/404
+200, http://facts.htb:80/500
+200, http://facts.htb:80/robots.txt
+200, http://facts.htb:80/up

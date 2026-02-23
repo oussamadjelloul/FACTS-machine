@@ -1,0 +1,18 @@
+Server: nginx/1.26.3 (Ubuntu)
+Date: Fri, 20 Feb 2026 23:49:51 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-frame-options: SAMEORIGIN
+x-xss-protection: 0
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: strict-origin-when-cross-origin
+plugin_front_cache: TRUE
+vary: Accept
+etag: W/"a05b9e38295de0322dbbb2ace7105ecb"
+cache-control: max-age=0, private, must-revalidate
+set-cookie: _factsapp_session=vvo0p%2FzWCCXT2jjZyJHJxzO%2BZiqYi04c3XT0kqrE%2BNk9xKeZGQmIQYFLco53pRXTx7mc%2FYlRWC4q%2Byh4jM1AJY1iGGBZOaUW8vaUTMRK3fLhhKk%2Bpnb2bMMK3z7SRXflx08IGgi880W4iq9rqIWTauZmXLdkduVn5YnArD5Qa3Mjc7ZzvdoufM67zkf1s8tMT2SAaGK003cFNGlsfB8pv9Hcp4rxd2iaqByxMrTu%2FdCr9rCAAnATmmoqYL6WYeFCGtgegRYOxjT%2BD3HmPGWaNnjtX8HRs%2B%2Bv4Q%3D%3D--tiUJjKstexLGqLJZ--FkLJNyNJyENvg9iYA0teAw%3D%3D; path=/; httponly; samesite=lax
+x-request-id: c843844e-ace5-4e2f-90ac-91113b9ce937
+x-runtime: 0.013503
+Content-Encoding: gzip
